@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProductCard from "@/src/components/marketplace/ProductCard";
 import { getProduct, getShop, products } from "../../../lib/catalog";
+import { formatPKR } from "@/src/lib/currency";
 
 export async function generateMetadata({
   params,
@@ -36,7 +37,7 @@ export default async function ProductDetailsPage({
         <div className="detail-copy">
           <span className="eyebrow">{product.category} · {product.trending ? "Trending find" : "Thoughtfully picked"}</span>
           <h1>{product.name}</h1>
-          <p className="detail-price">${product.price.toFixed(2)}</p>
+          <p className="detail-price">{formatPKR(product.price)}</p>
           <p className="detail-description">{product.description}</p>
           <div className="detail-tags">{product.tags.map((tag) => <span key={tag}>#{tag}</span>)}</div>
           {shop && (

@@ -6,6 +6,7 @@ import Link from "next/link";
 import type { SearchResults } from "@/src/types/catalog";
 import ProductCard from "./ProductCard";
 import ShopCard from "./ShopCard";
+import { pkrToUsd } from "@/src/lib/currency";
 
 export default function SearchExperience({
   initialQuery,
@@ -60,8 +61,8 @@ export default function SearchExperience({
     let filtered = results.products.filter(
       (product) =>
         (!category || product.category === category) &&
-        (!minPrice || product.price >= Number(minPrice)) &&
-        (!maxPrice || product.price <= Number(maxPrice)),
+        (!minPrice || product.price >= pkrToUsd(Number(minPrice))) &&
+        (!maxPrice || product.price <= pkrToUsd(Number(maxPrice))),
     );
     if (sort === "featured") {
       filtered = [...filtered].sort((a, b) => Number(b.featured) - Number(a.featured));
@@ -138,7 +139,7 @@ export default function SearchExperience({
               </select>
             </label>
             <label>
-              Min price
+              Min price (PKR)
               <input
                 type="number"
                 min="0"
@@ -149,7 +150,7 @@ export default function SearchExperience({
               />
             </label>
             <label>
-              Max price
+              Max price (PKR)
               <input
                 type="number"
                 min="0"

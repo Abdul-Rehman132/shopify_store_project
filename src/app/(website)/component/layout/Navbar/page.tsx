@@ -1,8 +1,27 @@
 // File: Navbar/page.tsx located in app-name/src/app/(website)/componenet/Navbar/
 
+"use client";
+
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import { useAuth } from "@/src/components/AuthProvider";
 
 export default function Navbar() {
+  const router = useRouter();
+  const { user, logout } = useAuth();
+  const [logoutError, setLogoutError] = useState("");
+
+  async function handleLogout() {
+    setLogoutError("");
+    try {
+      await logout();
+      router.replace("/login");
+    } catch (cause) {
+      setLogoutError(cause instanceof Error ? cause.message : "Could not log out.");
+    }
+  }
+
   return (
     <header className="site-header">
       <div className="nav-inner">
@@ -16,7 +35,12 @@ export default function Navbar() {
           <Link href="/categories">Categories</Link>
           <Link href="/about">About</Link>
         </nav>
-        <Link className="nav-search-link" href="/search">Search <span aria-hidden="true">⌕</span></Link>
+        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          {user && <span className="nav-user-name">Hi, {user.name.split(" ")[0]}</span>}
+          <Link className="nav-search-link" href="/search">Search <span aria-hidden="true">⌕</span></Link>
+          <button className="nav-logout" type="button" onClick={handleLogout}>Log out</button>
+          {logoutError && <span className="sr-only" role="alert">{logoutError}</span>}
+        </div>
       </div>
     </header>
   );
