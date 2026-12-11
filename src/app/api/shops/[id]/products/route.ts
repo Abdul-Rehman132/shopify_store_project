@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getShop, products } from "@/src/lib/catalog";
+import { getShop, products } from "../../../../../lib/catalog";
 
 export async function GET(
   _request: Request,

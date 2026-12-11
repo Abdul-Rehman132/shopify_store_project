@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ProductCard from "@/src/components/marketplace/ProductCard";
 import ShopCard from "@/src/components/marketplace/ShopCard";
-import { getShop, products, shops } from "@/src/lib/catalog";
+import { getShop, products, shops } from "../lib/catalog";
 
 export default function HomePage() {
   return (

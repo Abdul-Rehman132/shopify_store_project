@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProductCard from "@/src/components/marketplace/ProductCard";
-import { getCategories, getShop, products } from "@/src/lib/catalog";
+import { getCategories, getShop, products } from "../../../lib/catalog";
 
 function findCategory(slug: string) {
   return getCategories().find((category) => category.toLowerCase().replace(/\s+/g, "-") === slug.toLowerCase());

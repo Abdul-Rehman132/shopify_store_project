@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProductCard from "@/src/components/marketplace/ProductCard";
-import { getShop, products } from "@/src/lib/catalog";
+import { getShop, products } from "../../../lib/catalog";
 
 export async function generateMetadata({
   params,

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "everyday-field-watch",
+    "name": "Everyday Field Watch",
+    "description": "A durable, easy-to-read field watch designed for everyday adventures.",
+    "price": 128,
+    "category": "Accessories",
+    "tags": ["watch", "everyday", "outdoors"],
+    "shopId": "northstar",
+    "image": "/images/products/field-watch.svg",
+    "featured": true,
+    "trending": true
+  },
+  {
+    "id": "weekender-daypack",
+    "name": "Weekender Daypack",
+    "description": "A lightweight daypack with room for the essentials and a little more.",
+    "price": 84,
+    "category": "Outdoors",
+    "tags": ["bag", "travel", "daypack"],
+    "shopId": "northstar",
+    "image": "/images/products/daypack.svg",
+    "featured": true,
+    "trending": false
+  },
+  {
+    "id": "knit-everyday-sneakers",
+    "name": "Knit Everyday Sneakers",
+    "description": "Comfortable knit sneakers made for long walks and daily errands.",
+    "price": 96,
+    "category": "Style",
+    "tags": ["shoes", "comfortable", "knit"],
+    "shopId": "northstar",
+    "image": "/images/products/knit-sneakers.svg",
+    "featured": false,
+    "trending": true
+  },
+  {
+    "id": "canvas-market-tote",
+    "name": "Canvas Market Tote",
+    "description": "A sturdy canvas tote for market mornings, books, and daily carry.",
+    "price": 32,
+    "category": "Accessories",
+    "tags": ["tote", "canvas", "everyday"],
+    "shopId": "northstar",
+    "image": "/images/products/canvas-tote.svg",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": "ceramic-coffee-set",
+    "name": "Ceramic Coffee Set",
+    "description": "A handmade-feel cup and pour-over set for an unhurried coffee ritual.",
+    "price": 58,
+    "category": "Home",
+    "tags": ["coffee", "ceramic", "kitchen"],
+    "shopId": "slow-morning",
+    "image": "/images/products/coffee-set.svg",
+    "featured": true,
+    "trending": true
+  },
+  {
+    "id": "soft-glow-table-lamp",
+    "name": "Soft Glow Table Lamp",
+    "description": "A warm, gentle light for reading corners and quiet evenings.",
+    "price": 112,
+    "category": "Home",
+    "tags": ["lamp", "lighting", "home"],
+    "shopId": "slow-morning",
+    "image": "/images/products/table-lamp.svg",
+    "featured": true,
+    "trending": false
+  },
+  {
+    "id": "pocket-notebook-set",
+    "name": "Pocket Notebook Set",
+    "description": "Three pocket-sized notebooks for ideas, lists, and little observations.",
+    "price": 18,
+    "category": "Accessories",
+    "tags": ["notebook", "stationery", "writing"],
+    "shopId": "slow-morning",
+    "image": "/images/products/notebooks.svg",
+    "featured": false,
+    "trending": false
+  },
+  {
+    "id": "quiet-morning-speaker",
+    "name": "Quiet Morning Speaker",
+    "description": "A compact wireless speaker for music throughout your home.",
+    "price": 74,
+    "category": "Tech",
+    "tags": ["speaker", "audio", "wireless"],
+    "shopId": "slow-morning",
+    "image": "/images/products/speaker.svg",
+    "featured": false,
+    "trending": true
+  }
+]

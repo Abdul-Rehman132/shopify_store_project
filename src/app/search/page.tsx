@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import keywords from "../../../data/keywords.json";
 import SearchExperience from "@/src/components/marketplace/SearchExperience";
-import { getCategories } from "@/src/lib/catalog";
+import { getCategories } from "../../lib/catalog";
 
 export const metadata: Metadata = { title: "Search" };
 

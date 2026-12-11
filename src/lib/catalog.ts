@@ -1,6 +1,6 @@
-import productsData from "../../data/products.json";
-import shopsData from "../../data/shops.json";
-import type { Product, Shop } from "@/src/types/catalog";
+import productsData from "../data/products.json";
+import shopsData from "../data/shops.json";
+import type { Product, Shop } from "../types/catalog";
 
 export const products = productsData as Product[];
 export const shops = shopsData as Shop[];

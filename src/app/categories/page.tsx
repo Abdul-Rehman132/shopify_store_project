@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getCategories, products } from "@/src/lib/catalog";
+import { getCategories, products } from "../../lib/catalog";
 
 export const metadata: Metadata = { title: "Categories" };
 

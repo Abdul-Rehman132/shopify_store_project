@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ShopCard from "@/src/components/marketplace/ShopCard";
-import { shops } from "@/src/lib/catalog";
+import { shops } from "../../lib/catalog";
 
 export const metadata: Metadata = { title: "Featured shops" };
 

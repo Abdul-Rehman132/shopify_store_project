@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CatalogExplorer from "@/src/components/marketplace/CatalogExplorer";
-import { getCategories, products } from "@/src/lib/catalog";
+import { getCategories, products } from "../../lib/catalog";
 
 export const metadata: Metadata = { title: "Discover products" };
 

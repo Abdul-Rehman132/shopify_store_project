@@ -1,0 +1,18 @@
+[
+  {
+    "id": "northstar",
+    "name": "Northstar Supply",
+    "description": "Reliable everyday gear, thoughtfully made for life outdoors.",
+    "keywords": ["outdoors", "travel", "gear"],
+    "logo": "/images/shops/northstar.svg",
+    "featured": true
+  },
+  {
+    "id": "slow-morning",
+    "name": "Slow Morning",
+    "description": "Small comforts and considered essentials for your home.",
+    "keywords": ["home", "coffee", "slow living"],
+    "logo": "/images/shops/slow-morning.svg",
+    "featured": true
+  }
+]

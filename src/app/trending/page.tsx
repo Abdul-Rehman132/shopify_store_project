@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductCard from "@/src/components/marketplace/ProductCard";
-import { getShop, products } from "@/src/lib/catalog";
+import { getShop, products } from "../../lib/catalog";
 
 export const metadata: Metadata = { title: "Trending finds" };
 
