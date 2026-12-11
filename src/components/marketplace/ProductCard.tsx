@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/src/types/catalog";
+import { formatPKR } from "@/src/lib/currency";
 
 export default function ProductCard({
   product,
@@ -28,7 +29,7 @@ export default function ProductCard({
       <div className="product-card-copy">
         <div className="product-card-meta">
           <span>{product.category}</span>
-          <strong>${product.price.toFixed(2)}</strong>
+          <strong>{formatPKR(product.price)}</strong>
         </div>
         <h3>
           <Link href={`/products/${product.id}`}>{product.name}</Link>

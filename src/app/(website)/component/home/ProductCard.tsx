@@ -1,11 +1,9 @@
 import type { Product } from "@/src/types/product";
 import styles from "./Home.module.css";
+import { formatPKR } from "@/src/lib/currency";
 
 export default function ProductCard({ product }: { product: Product }) {
-  const price = new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: product.currency,
-  }).format(product.price);
+  const price = formatPKR(product.price);
 
   return (
     <article className={styles.card}>
