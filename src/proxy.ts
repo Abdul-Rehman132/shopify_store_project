@@ -21,7 +21,7 @@ export function proxy(request: NextRequest) {
   if (pathname.startsWith("/api/") && !claims) {
     return NextResponse.json({ error: "Authentication is required." }, { status: 401 });
   }
-  if (!claims && !isAuthPage) {
+  if (!claims && !isAuthPage && pathname !== "/") {
     return NextResponse.redirect(new URL("/register", request.url));
   }
   if (claims && isAuthPage) {

@@ -5,6 +5,7 @@ import { useEffect, type ReactNode } from "react";
 import Navbar from "@/src/app/(website)/component/layout/Navbar/page";
 import Footer from "@/src/app/(website)/component/layout/Footer/page";
 import { AuthProvider, useAuth } from "./AuthProvider";
+import WelcomeEntry from "./WelcomeEntry";
 
 function Shell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
@@ -16,14 +17,19 @@ function Shell({ children }: { children: ReactNode }) {
     if (!ready) return;
     if (isAuthenticated && isAuthPage) {
       router.replace("/");
-    } else if (!isAuthenticated && !isAuthPage) {
+    } else if (!isAuthenticated && !isAuthPage && pathname !== "/") {
       router.replace("/login");
     }
   }, [isAuthenticated, isAuthPage, ready, router]);
 
-  if (!ready) return <main className="auth-loading">Loading Foundry…</main>;
+  if (!ready) {
+    return pathname === "/" ? <WelcomeEntry /> : <main className="auth-loading">Loading Foundry…</main>;
+  }
   if (!isAuthenticated && isAuthPage) {
     return <>{children}</>;
+  }
+  if (!isAuthenticated && pathname === "/") {
+    return <WelcomeEntry />;
   }
   if (!isAuthenticated) return <main className="auth-loading">Loading Foundry…</main>;
 
