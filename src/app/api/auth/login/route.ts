@@ -18,12 +18,10 @@ export async function POST(request: Request) {
   if (!body || typeof body !== "object") {
     return NextResponse.json({ error: "Email and password are required." }, { status: 400 });
   }
-
   const input = body as Record<string, unknown>;
   if (typeof input.email !== "string" || typeof input.password !== "string") {
     return NextResponse.json({ error: "Email and password are required." }, { status: 400 });
   }
-
   const emailError = validateEmail(input.email);
   if (emailError) {
     return NextResponse.json({ error: emailError }, { status: 400 });
@@ -31,7 +29,6 @@ export async function POST(request: Request) {
   if (!input.password || input.password.length > 128) {
     return NextResponse.json({ error: "Enter a password of 1–128 characters." }, { status: 400 });
   }
-
   try {
     await connectToDatabase();
     const user = await User.findOne({ email: input.email.trim().toLowerCase() }).select("+password");

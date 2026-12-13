@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@tailwind utilities;
+/* @tailwind utilities; */
 
 
 :root {
@@ -863,6 +863,7 @@ a.nav-search-link {
   line-height: 1.6;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .product-shop-link {
@@ -1642,6 +1643,7 @@ a.nav-search-link {
   color: var(--green);
   font-size: 11px;
   font-weight: 700;
+  color:#e9eee5
 }
 
 .welcome-entry-browse a:hover {
