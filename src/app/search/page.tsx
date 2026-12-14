@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import keywords from "../../../data/keywords.json";
 import SearchExperience from "@/src/components/marketplace/SearchExperience";
 import { getCategories } from "../../lib/catalog";
 
@@ -17,7 +16,7 @@ export default async function SearchPage({
         <span className="eyebrow">The good-find finder</span>
         <h1>Let curiosity lead.</h1>
         <p>Search products, makers, and little details that make a find feel just right.</p>
-        <SearchExperience initialQuery={q} categories={getCategories()} suggestions={keywords} />
+        <SearchExperience initialQuery={q} categories={getCategories()} suggestions={["watch", "laptop", "shoes", "home"]} />
       </section>
     </main>
   );

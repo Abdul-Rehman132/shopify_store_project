@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import type { Product } from "@/src/types/catalog";
 import ProductCard from "./ProductCard";
+import { pkrToUsd } from "@/src/lib/currency";
 
 export default function CatalogExplorer({ categories }: { categories: string[] }) {
   const [category, setCategory] = useState("");
@@ -16,8 +17,8 @@ export default function CatalogExplorer({ categories }: { categories: string[] }
   useEffect(() => {
     const params = new URLSearchParams({ sort });
     if (category) params.set("category", category);
-    if (minPrice) params.set("minPrice", minPrice);
-    if (maxPrice) params.set("maxPrice", maxPrice);
+    if (minPrice) params.set("minPrice", String(pkrToUsd(Number(minPrice))));
+    if (maxPrice) params.set("maxPrice", String(pkrToUsd(Number(maxPrice))));
     const controller = new AbortController();
     setLoading(true);
     setError("");
@@ -48,7 +49,7 @@ export default function CatalogExplorer({ categories }: { categories: string[] }
           </select>
         </label>
         <label>
-          Min price
+          Min price (PKR)
           <input
             type="number"
             min="0"
@@ -59,7 +60,7 @@ export default function CatalogExplorer({ categories }: { categories: string[] }
           />
         </label>
         <label>
-          Max price
+          Max price (PKR)
           <input
             type="number"
             min="0"

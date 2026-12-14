@@ -17,7 +17,7 @@ export default function Footer() {
           <Link href="/about">Our story</Link>
           <Link href="/contact">Contact</Link>
         </div>
-        <p className="footer-note">A student-built discovery project. Made with care.</p>
+        <p className="footer-note">© 2026 Foundry. All rights reserved.</p>
       </div>
     </footer>
   );

@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import ProductCard from "@/src/components/marketplace/ProductCard";
 import ShopCard from "@/src/components/marketplace/ShopCard";
+import HeroWatchShowcase from "@/src/components/HeroWatchShowcase";
 import { getShop, products, shops } from "../lib/catalog";
 
 export default function HomePage() {
@@ -19,14 +19,7 @@ export default function HomePage() {
             </div>
             <div className="hero-proof"><span className="proof-dot" /> Curated with care, discovered locally</div>
           </div>
-          <div className="hero-art">
-            <div className="hero-image-frame">
-              <Image src="/images/products/field-watch.svg" alt="Illustration of the Everyday Field Watch" width={640} height={480} priority />
-            </div>
-            <div className="floating-note"><span>01 / EDITOR’S PICK</span><strong>Good things, built to last.</strong></div>
-            <span className="hero-sparkle sparkle-one">✳</span>
-            <span className="hero-sparkle sparkle-two">✳</span>
-          </div>
+          <HeroWatchShowcase />
         </div>
         <div className="hero-bottom-line"><span>Curious by nature</span><span>Thoughtful by design</span><span>Independent by choice</span></div>
       </section>

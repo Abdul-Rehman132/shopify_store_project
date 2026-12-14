@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Navbar from "./(website)/component/layout/Navbar/page";
-import Footer from "./(website)/component/layout/Footer/page";
+import AppShell from "@/src/components/AppShell";
 
 export const metadata: Metadata = {
   title: {
@@ -19,9 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Navbar />
-        {children}
-        <Footer />
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );
