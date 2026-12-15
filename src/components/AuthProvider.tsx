@@ -40,10 +40,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [user, setUser] = useState<UserSummary | null>(null);
 
-  useEffect(() => {
+ useEffect(() => {
     let active = true;
     const token = localStorage.getItem(TOKEN_KEY);
     if (!token) {
+      setUser(null);
       setReady(true);
       return () => {
         active = false;
@@ -55,17 +56,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then(async (response) => {
+        if (response.status === 401) {
+          localStorage.removeItem(TOKEN_KEY);
+          return null;
+        }
         if (!response.ok) {
-          if (response.status === 401) localStorage.removeItem(TOKEN_KEY);
           throw new Error("Could not validate the saved session.");
         }
         return (await response.json()) as { user: UserSummary };
       })
       .then((result) => {
-        if (active) setUser(result.user);
+        if (!active) return;
+        setUser(result ? result.user : null);
       })
       .catch((cause: unknown) => {
         console.error("Could not validate the saved Foundry session.", cause);
+        if (active) setUser(null);
       })
       .finally(() => {
         if (active) setReady(true);
