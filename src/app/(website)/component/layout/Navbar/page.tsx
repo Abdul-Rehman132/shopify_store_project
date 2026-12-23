@@ -34,6 +34,7 @@ export default function Navbar() {
           <Link href="/shops">Shops</Link>
           <Link href="/categories">Categories</Link>
           <Link href="/about">About</Link>
+          <Link href="/assignment4">Assignment #4</Link>
         </nav>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           {user && <span className="nav-user-name">Hi, {user.name.split(" ")[0]}</span>}

@@ -1715,3 +1715,386 @@ a.nav-search-link {
     margin-top: 19px;
   }
 }
+
+.a4-page {
+  width: min(1240px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 64px 0 96px;
+}
+
+.a4-page-header,
+.a4-table-heading,
+.a4-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.a4-page-header {
+  margin-bottom: 32px;
+}
+
+.a4-page-header h1 {
+  margin: 8px 0 6px;
+  color: var(--colorPrimarySecondary);
+  font-family: var(--font-family-heading);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.a4-page-header p,
+.a4-table-heading p {
+  margin: 0;
+  color: var(--colorTextMuted);
+}
+
+.a4-eyebrow {
+  color: var(--colorPrimary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.a4-header-count {
+  flex: 0 0 auto;
+  padding: 9px 14px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 999px;
+  color: var(--colorPrimarySecondary);
+  font-size: 12px;
+}
+
+.a4-table-list {
+  display: grid;
+  gap: 24px;
+}
+
+.a4-table-card {
+  overflow: hidden;
+  border: 1px solid var(--colorBorder);
+  border-radius: 15px;
+  background: var(--cardBackground);
+  box-shadow: 0 12px 35px color-mix(in srgb, var(--colorPrimarySecondary) 5%, transparent);
+}
+
+.a4-table-heading {
+  padding: 23px 26px 19px;
+}
+
+.a4-table-heading h2 {
+  margin: 0 0 5px;
+  color: var(--cardForeground);
+  font-family: var(--font-family-heading);
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.a4-table-heading p {
+  font-size: 13px;
+}
+
+.a4-button,
+.a4-row-button,
+.a4-icon-button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.a4-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.a4-button-primary {
+  background: var(--buttonBackground);
+  color: var(--buttonForeground);
+}
+
+.a4-button-primary:hover {
+  background: var(--buttonHoverBackground);
+}
+
+.a4-button-secondary {
+  border-color: var(--colorBorder);
+  background: transparent;
+  color: var(--foreground);
+}
+
+.a4-button:disabled,
+.a4-row-button:disabled,
+.a4-icon-button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+.a4-table-scroll {
+  overflow-x: auto;
+}
+
+.a4-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.a4-data-table th,
+.a4-data-table td {
+  padding: 13px 18px;
+  border-top: 1px solid var(--colorBorder);
+  color: var(--cardForeground);
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.a4-data-table th {
+  background: color-mix(in srgb, var(--backgroundSecondary) 52%, var(--cardBackground));
+  color: var(--colorTextMuted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.a4-data-table th:first-child,
+.a4-data-table td:first-child {
+  padding-left: 26px;
+}
+
+.a4-data-table th:last-child,
+.a4-data-table td:last-child {
+  padding-right: 26px;
+}
+
+.a4-empty-cell {
+  height: 66px;
+  color: var(--colorTextMuted) !important;
+  text-align: center;
+}
+
+.a4-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.a4-row-button {
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--colorPrimary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.a4-row-button:hover {
+  border-color: var(--colorBorder);
+  background: var(--backgroundSecondary);
+}
+
+.a4-row-delete {
+  color: #a63d3d;
+}
+
+.a4-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--colorPrimaryLight);
+  color: var(--colorPrimary);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.a4-table-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 26px;
+  border-top: 1px solid var(--colorBorder);
+  color: var(--colorTextMuted);
+  font-size: 10px;
+}
+
+.a4-alert {
+  margin: 0 0 18px;
+  padding: 11px 14px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.a4-alert-error {
+  border-color: color-mix(in srgb, #a63d3d 30%, transparent);
+  background: color-mix(in srgb, #a63d3d 8%, var(--cardBackground));
+  color: #a63d3d;
+}
+
+.a4-alert-success {
+  border-color: color-mix(in srgb, var(--colorPrimary) 30%, transparent);
+  background: color-mix(in srgb, var(--colorPrimary) 8%, var(--cardBackground));
+  color: var(--colorPrimary);
+}
+
+.a4-dialog-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  overflow-y: auto;
+  place-items: center;
+  padding: 24px;
+  background: rgb(5 20 21 / 62%);
+}
+
+.a4-dialog {
+  width: min(540px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  padding: 25px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 13px;
+  background: var(--cardBackground);
+  color: var(--cardForeground);
+  box-shadow: 0 25px 80px rgb(0 0 0 / 25%);
+}
+
+.a4-dialog-heading {
+  margin-bottom: 19px;
+}
+
+.a4-dialog-heading h2 {
+  margin: 5px 0 0;
+  font-family: var(--font-family-heading);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.a4-icon-button {
+  width: 35px;
+  height: 35px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.a4-form {
+  display: grid;
+  gap: 15px;
+}
+
+.a4-field {
+  display: grid;
+  gap: 6px;
+  color: var(--cardForeground);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.a4-field input,
+.a4-field select,
+.a4-field textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 6px;
+  background: var(--cardBackground);
+  color: var(--cardForeground);
+  font: inherit;
+  font-weight: 400;
+}
+
+.a4-field textarea {
+  resize: vertical;
+}
+
+.a4-field input:focus,
+.a4-field select:focus,
+.a4-field textarea:focus {
+  border-color: var(--colorPrimary);
+  outline: 2px solid color-mix(in srgb, var(--colorPrimary) 18%, transparent);
+}
+
+.a4-checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--cardForeground);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.a4-checkbox-field input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--colorPrimary);
+}
+
+.a4-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 5px;
+}
+
+@media (max-width: 720px) {
+  .a4-page {
+    width: calc(100% - 32px);
+    padding: 38px 0 64px;
+  }
+
+  .a4-page-header,
+  .a4-table-heading {
+    align-items: flex-start;
+  }
+
+  .a4-page-header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .a4-table-heading {
+    flex-direction: column;
+    padding: 20px 18px;
+  }
+
+  .a4-table-heading .a4-button {
+    align-self: stretch;
+  }
+
+  .a4-data-table th,
+  .a4-data-table td {
+    padding: 12px;
+  }
+
+  .a4-data-table th:first-child,
+  .a4-data-table td:first-child {
+    padding-left: 18px;
+  }
+
+  .a4-data-table th:last-child,
+  .a4-data-table td:last-child {
+    padding-right: 18px;
+  }
+
+  .a4-table-footer {
+    padding: 10px 18px;
+  }
+}
